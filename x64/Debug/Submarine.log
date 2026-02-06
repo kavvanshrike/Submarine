@@ -1,0 +1,4 @@
+﻿  Submarine.cpp
+C:\Users\User\Desktop\AIE 2026\Classes\Intro to C++\Submarine\Submarine\Submarine.cpp(66,11): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+C:\Users\User\Desktop\AIE 2026\Classes\Intro to C++\Submarine\Submarine\Submarine.cpp(107,13): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  Submarine.vcxproj -> C:\Users\User\Desktop\AIE 2026\Classes\Intro to C++\Submarine\x64\Debug\Submarine.exe
